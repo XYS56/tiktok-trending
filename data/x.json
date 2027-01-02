@@ -1,209 +1,11 @@
 {
-  "updated_at": "2027-01-01T23:57:37.619Z",
+  "updated_at": "2027-01-02T05:02:42.091Z",
   "source": "getdaytrends.com",
   "count": 40,
   "items": [
     {
-      "title": "箱根駅伝",
-      "url": "https://getdaytrends.com/trend/%25E7%25AE%25B1%25E6%25A0%25B9%25E9%25A7%2585%25E4%25BC%259D/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "الهلال",
-      "url": "https://getdaytrends.com/trend/%25D8%25A7%25D9%2584%25D9%2587%25D9%2584%25D8%25A7%25D9%2584/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Iowa",
-      "url": "https://getdaytrends.com/trend/Iowa/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Mashhad",
-      "url": "https://getdaytrends.com/trend/Mashhad/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "#AEWDynamite",
-      "url": "https://getdaytrends.com/trend/%2523AEWDynamite/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Geórgia",
-      "url": "https://getdaytrends.com/trend/Ge%25C3%25B3rgia/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Notre Dame",
-      "url": "https://getdaytrends.com/trend/Notre%2520Dame/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Everton",
-      "url": "https://getdaytrends.com/trend/Everton/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Leeds",
-      "url": "https://getdaytrends.com/trend/Leeds/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Rose Bowl",
-      "url": "https://getdaytrends.com/trend/Rose%2520Bowl/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Moyes",
-      "url": "https://getdaytrends.com/trend/Moyes/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "#SpendaWrapped",
-      "url": "https://getdaytrends.com/trend/%2523SpendaWrapped/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "#1Companhia",
-      "url": "https://getdaytrends.com/trend/%25231Companhia/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "#ひかリュウ",
-      "url": "https://getdaytrends.com/trend/%2523%25E3%2581%25B2%25E3%2581%258B%25E3%2583%25AA%25E3%2583%25A5%25E3%2582%25A6/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Tehran",
-      "url": "https://getdaytrends.com/trend/Tehran/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "سافيتش",
-      "url": "https://getdaytrends.com/trend/%25D8%25B3%25D8%25A7%25D9%2581%25D9%258A%25D8%25AA%25D8%25B4/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "طهران",
-      "url": "https://getdaytrends.com/trend/%25D8%25B7%25D9%2587%25D8%25B1%25D8%25A7%25D9%2586/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "#TheTraitors",
-      "url": "https://getdaytrends.com/trend/%2523TheTraitors/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "CJ Carr",
-      "url": "https://getdaytrends.com/trend/CJ%2520Carr/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "مشهد الايرانيه",
-      "url": "https://getdaytrends.com/trend/%25D9%2585%25D8%25B4%25D9%2587%25D8%25AF%2520%25D8%25A7%25D9%2584%25D8%25A7%25D9%258A%25D8%25B1%25D8%25A7%25D9%2586%25D9%258A%25D9%2587/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "New Year's Day",
-      "url": "https://getdaytrends.com/trend/New%2520Year%26%23x27%3Bs%2520Day/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Rob Cross",
-      "url": "https://getdaytrends.com/trend/Rob%2520Cross/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Pickford",
-      "url": "https://getdaytrends.com/trend/Pickford/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "初夢の日",
-      "url": "https://getdaytrends.com/trend/%25E5%2588%259D%25E5%25A4%25A2%25E3%2581%25AE%25E6%2597%25A5/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Meşhed",
-      "url": "https://getdaytrends.com/trend/Me%25C5%259Fhed/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "انزاغي",
-      "url": "https://getdaytrends.com/trend/%25D8%25A7%25D9%2586%25D8%25B2%25D8%25A7%25D8%25BA%25D9%258A/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Carson Wentz",
-      "url": "https://getdaytrends.com/trend/Carson%2520Wentz/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Littler",
-      "url": "https://getdaytrends.com/trend/Littler/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Mojtaba Khamenei",
-      "url": "https://getdaytrends.com/trend/Mojtaba%2520Khamenei/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Lewin",
-      "url": "https://getdaytrends.com/trend/Lewin/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Kyle Fletcher",
-      "url": "https://getdaytrends.com/trend/Kyle%2520Fletcher/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "نيويورك بوست",
-      "url": "https://getdaytrends.com/trend/%25D9%2586%25D9%258A%25D9%2588%25D9%258A%25D9%2588%25D8%25B1%25D9%2583%2520%25D8%25A8%25D9%2588%25D8%25B3%25D8%25AA/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://getdaytrends.com/trend/Grok%25205/",
-      "hot": "",
-      "desc": "X 全球趋势 · getdaytrends"
-    },
-    {
-      "title": "Karaj",
-      "url": "https://getdaytrends.com/trend/Karaj/",
+      "title": "#箱根駅伝",
+      "url": "https://getdaytrends.com/trend/%2523%25E7%25AE%25B1%25E6%25A0%25B9%25E9%25A7%2585%25E4%25BC%259D/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     },
@@ -214,32 +16,230 @@
       "desc": "X 全球趋势 · getdaytrends"
     },
     {
-      "title": "Nick Wayne",
-      "url": "https://getdaytrends.com/trend/Nick%2520Wayne/",
+      "title": "山の名探偵",
+      "url": "https://getdaytrends.com/trend/%25E5%25B1%25B1%25E3%2581%25AE%25E5%2590%258D%25E6%258E%25A2%25E5%2581%25B5/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     },
     {
-      "title": "Rohl",
-      "url": "https://getdaytrends.com/trend/Rohl/",
+      "title": "ジェシー",
+      "url": "https://getdaytrends.com/trend/%25E3%2582%25B8%25E3%2582%25A7%25E3%2582%25B7%25E3%2583%25BC/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     },
     {
-      "title": "new york post",
-      "url": "https://getdaytrends.com/trend/new%2520york%2520post/",
+      "title": "工藤くん",
+      "url": "https://getdaytrends.com/trend/%25E5%25B7%25A5%25E8%2597%25A4%25E3%2581%258F%25E3%2582%2593/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     },
     {
-      "title": "Bear Bachmeier",
-      "url": "https://getdaytrends.com/trend/Bear%2520Bachmeier/",
+      "title": "往路優勝",
+      "url": "https://getdaytrends.com/trend/%25E5%25BE%2580%25E8%25B7%25AF%25E5%2584%25AA%25E5%258B%259D/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     },
     {
-      "title": "Elland Road",
-      "url": "https://getdaytrends.com/trend/Elland%2520Road/",
+      "title": "israel",
+      "url": "https://getdaytrends.com/trend/israel/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "#スパリク_初夢リマインダーCP",
+      "url": "https://getdaytrends.com/trend/%2523%25E3%2582%25B9%25E3%2583%2591%25E3%2583%25AA%25E3%2582%25AF_%25E5%2588%259D%25E5%25A4%25A2%25E3%2583%25AA%25E3%2583%259E%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2580%25E3%2583%25BCCP/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "ルミナステア",
+      "url": "https://getdaytrends.com/trend/%25E3%2583%25AB%25E3%2583%259F%25E3%2583%258A%25E3%2582%25B9%25E3%2583%2586%25E3%2582%25A2/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "MOAB",
+      "url": "https://getdaytrends.com/trend/MOAB/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "東洋大学",
+      "url": "https://getdaytrends.com/trend/%25E6%259D%25B1%25E6%25B4%258B%25E5%25A4%25A7%25E5%25AD%25A6/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "IRGC",
+      "url": "https://getdaytrends.com/trend/IRGC/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "#なんのたね",
+      "url": "https://getdaytrends.com/trend/%2523%25E3%2581%25AA%25E3%2582%2593%25E3%2581%25AE%25E3%2581%259F%25E3%2581%25AD/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "工藤慎作",
+      "url": "https://getdaytrends.com/trend/%25E5%25B7%25A5%25E8%2597%25A4%25E6%2585%258E%25E4%25BD%259C/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "東洋の子",
+      "url": "https://getdaytrends.com/trend/%25E6%259D%25B1%25E6%25B4%258B%25E3%2581%25AE%25E5%25AD%2590/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "ايران",
+      "url": "https://getdaytrends.com/trend/%25D8%25A7%25D9%258A%25D8%25B1%25D8%25A7%25D9%2586/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "東洋の林くん",
+      "url": "https://getdaytrends.com/trend/%25E6%259D%25B1%25E6%25B4%258B%25E3%2581%25AE%25E6%259E%2597%25E3%2581%258F%25E3%2582%2593/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "Mother of All Bombs",
+      "url": "https://getdaytrends.com/trend/Mother%2520of%2520All%2520Bombs/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "Tel Aviv",
+      "url": "https://getdaytrends.com/trend/Tel%2520Aviv/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "山の問題",
+      "url": "https://getdaytrends.com/trend/%25E5%25B1%25B1%25E3%2581%25AE%25E5%2595%258F%25E9%25A1%258C/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "高石くん",
+      "url": "https://getdaytrends.com/trend/%25E9%25AB%2598%25E7%259F%25B3%25E3%2581%258F%25E3%2582%2593/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "工藤選手",
+      "url": "https://getdaytrends.com/trend/%25E5%25B7%25A5%25E8%2597%25A4%25E9%2581%25B8%25E6%2589%258B/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "結婚発表",
+      "url": "https://getdaytrends.com/trend/%25E7%25B5%2590%25E5%25A9%259A%25E7%2599%25BA%25E8%25A1%25A8/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "青森山田",
+      "url": "https://getdaytrends.com/trend/%25E9%259D%2592%25E6%25A3%25AE%25E5%25B1%25B1%25E7%2594%25B0/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "#GOPAYGRATIS",
+      "url": "https://getdaytrends.com/trend/%2523GOPAYGRATIS/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "中央大学",
+      "url": "https://getdaytrends.com/trend/%25E4%25B8%25AD%25E5%25A4%25AE%25E5%25A4%25A7%25E5%25AD%25A6/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "学生連合",
+      "url": "https://getdaytrends.com/trend/%25E5%25AD%25A6%25E7%2594%259F%25E9%2580%25A3%25E5%2590%2588/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "相手の年齢",
+      "url": "https://getdaytrends.com/trend/%25E7%259B%25B8%25E6%2589%258B%25E3%2581%25AE%25E5%25B9%25B4%25E9%25BD%25A2/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "低体温症",
+      "url": "https://getdaytrends.com/trend/%25E4%25BD%258E%25E4%25BD%2593%25E6%25B8%25A9%25E7%2597%2587/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "あと1キロ",
+      "url": "https://getdaytrends.com/trend/%25E3%2581%2582%25E3%2581%25A81%25E3%2582%25AD%25E3%2583%25AD/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "総合優勝",
+      "url": "https://getdaytrends.com/trend/%25E7%25B7%258F%25E5%2590%2588%25E5%2584%25AA%25E5%258B%259D/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "Saeed Jalili",
+      "url": "https://getdaytrends.com/trend/Saeed%2520Jalili/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "GBU-43",
+      "url": "https://getdaytrends.com/trend/GBU-43/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "長谷川くん",
+      "url": "https://getdaytrends.com/trend/%25E9%2595%25B7%25E8%25B0%25B7%25E5%25B7%259D%25E3%2581%258F%25E3%2582%2593/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "東洋大丈夫",
+      "url": "https://getdaytrends.com/trend/%25E6%259D%25B1%25E6%25B4%258B%25E5%25A4%25A7%25E4%25B8%2588%25E5%25A4%25AB/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "イスラエル",
+      "url": "https://getdaytrends.com/trend/%25E3%2582%25A4%25E3%2582%25B9%25E3%2583%25A9%25E3%2582%25A8%25E3%2583%25AB/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "静岡学園",
+      "url": "https://getdaytrends.com/trend/%25E9%259D%2599%25E5%25B2%25A1%25E5%25AD%25A6%25E5%259C%2592/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "一斉スタート",
+      "url": "https://getdaytrends.com/trend/%25E4%25B8%2580%25E6%2596%2589%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%2588/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "髙石くん",
+      "url": "https://getdaytrends.com/trend/%25E9%25AB%2599%25E7%259F%25B3%25E3%2581%258F%25E3%2582%2593/",
+      "hot": "",
+      "desc": "X 全球趋势 · getdaytrends"
+    },
+    {
+      "title": "Tehran",
+      "url": "https://getdaytrends.com/trend/Tehran/",
       "hot": "",
       "desc": "X 全球趋势 · getdaytrends"
     }
